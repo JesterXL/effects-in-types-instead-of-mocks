@@ -1,0 +1,24 @@
+{
+  "name": "effects-in-types-instead-of-mocks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest",
+    "tdd": "vitest --watch --coverage=false"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JesterXL/effects-in-types-instead-of-mocks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JesterXL/effects-in-types-instead-of-mocks/issues"
+  },
+  "homepage": "https://github.com/JesterXL/effects-in-types-instead-of-mocks#readme",
+  "description": "",
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
